@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_moderacion_catmod",
+  "source_file": "moderacion_diamantes_catmod.sas",
+  "source_blob_sha": "da2f1710768f28958f2bbf564009061e6d3499a7",
+  "source_commit": "9bd5564616f023615a3cb38df3c752957142f8e1",
+  "notes": "Dummy-coded cut moderation: cross-product DATA step plus PROC REG with TEST crossp1=0,crossp2=0 on the same 90-row inlined sample; proc import replaced by datalines"
+}

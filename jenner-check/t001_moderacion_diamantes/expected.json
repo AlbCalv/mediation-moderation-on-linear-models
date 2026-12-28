@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-28T06:08:19.255213Z",
+  "_captured_run_id": "r_46629a81e7e94b98aa818a42dc5f5f2a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DIAMANTES has 90 observations and 4 variables.",
+    "NOTE: PROCEDURE GLM used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
