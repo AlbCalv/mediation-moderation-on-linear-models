@@ -1,0 +1,47 @@
+                                                   The Jenner System               06:07 Monday, December 28, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: price                                                
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   5   973960266  194792053    103.15    <.0001
+                          Error                  84   158621193    1888348                    
+                          Corrected Total        89  1132581459                               
+
+                               Root MSE          1374.17158    R-Square            0.8599
+                               Dependent Mean    3695.78889    Adj R-Sq            0.8516
+                               Coeff Var           37.18209
+
+                                                  Parameter Estimates                      
+
+                                                   Parameter   Standard                    
+                            Variable         DF     Estimate      Error   t Value  Pr > |t|
+                            ---------  --------  -----------  ---------  --------  --------
+                            Intercept         1  -2455.21331  504.04821     -4.87    <.0001
+                            d1                1    413.44298  769.63854      0.54    0.5926
+                            d2                1    254.90985  700.94973      0.36    0.7170
+                            carat             1   7710.42367  539.49696     14.29    <.0001
+                            crossp1           1  -1717.60440  740.43893     -2.32    0.0228
+                            crossp2           1    -65.62406  805.51584     -0.08    0.9353
+
+                                                   The Jenner System               06:07 Monday, December 28, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+
+                                      Test 1 Results for Dependent Variable price    
+
+                                                             Mean                    
+                                  Source             DF    Square   F Value    Pr > F
+                                  -----------  --------  --------  --------  --------
+                                  Numerator           2   6448380      3.41    0.0375
+                                  Denominator        84   1888348                    
+

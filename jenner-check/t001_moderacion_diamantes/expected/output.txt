@@ -1,0 +1,44 @@
+                                                   The Jenner System               06:07 Monday, December 28, 2026     1
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+
+                                                   The Jenner System               06:07 Monday, December 28, 2026     2
+
+                                                   The GLM Procedure
+                                               Dependent Variable: price                       
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   3   932290892    310763631    133.43    <.0001
+                         Error                  86   200290567      2328960                    
+                         Corrected Total        89  1132581459                                 
+
+                                       R-Square  Coeff Var  Root MSE  price Mean
+                                       --------  ---------  --------  ----------
+                                       0.823156   41.29276  1526.093    3695.789
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          carat               1  930749841.1  930749841.1    399.64    <.0001
+                          table               1      87200.6      87200.6      0.04    0.8470
+                          carat*table         1    1453850.1    1453850.1      0.62    0.4316
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          carat               1   292516.194   292516.194      0.13    0.7239
+                          table               1   734956.929   734956.929      0.32    0.5757
+                          carat*table         1  1453850.090  1453850.090      0.62    0.4316
+
+                                                            Standard                    
+                               Parameter       Estimate        Error   t Value  Pr > |t|
+                               -----------  -----------  -----------  --------  --------
+                               Intercept    1371.999495  5915.037973      0.23    0.8171
+                               carat        2066.596876  5831.252320      0.35    0.7239
+                               table         -57.424170   102.222101     -0.56    0.5757
+                               carat*table    78.912645    99.877533      0.79    0.4316
+

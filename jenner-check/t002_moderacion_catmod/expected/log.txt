@@ -1,0 +1,46 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Cargado de los datos (muestra de datos/diamantes.csv)*;
+5          data diamantes;
+6           length cut $9;
+7           input carat cut $ table price;
+8           datalines;
+99         ;
+100        run;
+
+NOTE: The data set WORK.DIAMANTES has 90 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        *Creación de los productos cruzados para las categorías cut="Fair" y cut"Premium";
+103        data diamantes;
+104        set diamantes;
+105        d1=(cut="Fair");
+106        d2=(cut="Premium");
+107        crossp1=carat*d1;
+108        crossp2=carat*d2;
+109        run;
+
+NOTE: There were 90 observations read from the data set WORK.DIAMANTES.
+NOTE: The data set WORK.DIAMANTES has 90 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+110
+111        *Moderación categórica con cut="Good" como categoría base";
+112        proc reg data=diamantes;
+113        model price=d1 d2 carat crossp1 crossp2;
+114        test crossp1=0,crossp2=0;
+115        run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

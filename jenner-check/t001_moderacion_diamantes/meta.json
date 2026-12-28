@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_moderacion_diamantes",
+  "source_file": "moderacion_diamantes.sas",
+  "source_blob_sha": "9ed9c192065d970061f2053c33a2a9d137dd2f75",
+  "source_commit": "9bd5564616f023615a3cb38df3c752957142f8e1",
+  "notes": "PROC GLM moderation model price=carat table carat*table on a 90-row stratified sample of datos/diamantes.csv (cut Fair/Good/Premium) inlined as datalines; proc import replaced by the datalines step"
+}
